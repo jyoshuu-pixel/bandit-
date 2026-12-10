@@ -32,8 +32,33 @@ the password used to enetr this level:xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
 
 #level 5 to level 6
 --
-By using the command find . -type f -size 1033c ! -executable we find the type of the file present in the
-directory after that using the file command we can understand that type of file in it at last using the
-cat command we came to know about the password for the next level
-the password used to enter this level :
+By using the command find . -type f -size 1033c ! -executable we find the type of the file present in thedirectory after that using the file command we can understand that type of file in it at last using the cat command we came to know about the password for the next level
+the password used to enter this level : 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+--
+#level 6 to level 7
+--
+By using the command find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null we can understand the file which is in that format and we can get the file after using the cat command 
+cat /var/lib/dpkg/info/bandit7.password we can read the password present in it
+the password used to enter this level : pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
+--
+# level 7 to level 8
+--
+By using the command ls i found the file data.txt in it then i used the grep command to find the millionth and the command used is grep "millionth" data.txt atlast i found the password for the next level
+the password used to enter this level is : Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+--
+
+#level 8 to level 9
+--
+By using the command ls at first i find the data.txt directory then by using the sort command to arranges the lines alphabetically, placing identical lines together.after that using the command 
+sort data.txt | uniq -u which occurs at once then it is the password for the next level
+the password used to enter this level is : VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+--
+
+#level 8 to level 9
+--
+By using the command strings data.txt to displays readable text from a file, even if the file contains binary data after that using strings data.txt | grep "=" command to Find the text preceded by = and atlast we get the password for the next level
+the password used to enter this level is : EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
+--
+
+
 
