@@ -54,11 +54,38 @@ sort data.txt | uniq -u which occurs at once then it is the password for the nex
 the password used to enter this level is : VR1ljMayciFxbnUokuQmJFw6QC9VKtub
 --
 
-#level 8 to level 9
+#level 9 to level 10
 --
 By using the command strings data.txt to displays readable text from a file, even if the file contains binary data after that using strings data.txt | grep "=" command to Find the text preceded by = and atlast we get the password for the next level
 the password used to enter this level is : EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
 --
+#level 10 to level 11
+--
+By using the command ls i came tl know the directories present in it then using the cat command cat.txt we read the file then to decode it we use the command base64 -d data.txt at last after this we got the password for the next level.
+the password used to enter this level is :B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+--
+
+#level 11 to level 12
+--
+By using the command cat data.txt we used to read the data presemt in it then after this to rotate/translate the letters by 13 positions we use the command cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m' and after entering this command we got the password for the next bandit
+the password used to enter this level : pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
+--
+
+#level 12 to level 13
+--
+I created a temporary directory using mktemp -d and copied data.txt into it. I converted the hexdump using xxd -r and identified the file types using file. I repeatedly decompressed the files using gzip, bzip2, and tar until I obtained a readable ASCII text file. Finally, I used cat data8 to retrieve the password for Level 13.
+the password used to enter this level is : GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+--
+
+#level 13 to level 14
+--
+connected to Bandit Level 13 using ssh bandit13@bandit.labs.overthewire.org -p 2220 and checked the files using ls. Then, I used exit to return to Kali and created a folder using mkdir -p /tmp/bandit13. I copied the private key using scp -P 2220 bandit13@bandit.labs.overthewire.org:~/sshkey.private /tmp/bandit13/ and changed its permissions using chmod 600 /tmp/bandit13/sshkey.private. Next, I logged in as Bandit 14 using ssh -i /tmp/bandit13/sshkey.private bandit14@bandit.labs.overthewire.org -p 2220. Finally, I verified the login using whoami and retrieved the next password using cat /etc/bandit_pass/bandit14.
+the password used to enter this level is : qQYQiHOBPR8zR61qxYqX45quvihF2uzk
+--
+
+#level 14 to level 15
+--
+the password used to enter this level : aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
 
 
 
